@@ -1,0 +1,8 @@
+Confidentiality
+	Achieved via symmetric encryption after the handshake (e.g. AES-GCM or ChaCha20-Poly1305).
+	Client and server derive shared session keys using an (EC)DH key exchange in the handshake.
+Integrity
+Ensured with either:
+	MAC (e.g. HMAC-SHA256) + encryption (TLS 1.2), or
+	AEAD modes (e.g. AES-GCM) in TLS 1.2/1.3, which provide both encryption and integrity.
+TLS record layer includes sequence numbers and MAC/AEAD tags so any modification is detected.

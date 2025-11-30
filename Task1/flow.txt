@@ -1,0 +1,4 @@
+1. RSA keypair generation (public shared, private kept secret)
+2. AES-256 used for actual message (fast, symmetric)
+3. AES key encrypted with RSA (hybrid encryption)
+4. Decryption flow is reverse (RSA → AES)

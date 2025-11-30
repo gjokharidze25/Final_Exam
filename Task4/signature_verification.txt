@@ -1,0 +1,11 @@
+gpg: encrypted with 3072-bit RSA key, ID EC24D510, created 2025-11-30
+      "Bob-key (Bob) <bob@sangu.edu.ge>"
+gpg: Signature made Sun 30 Nov 2025 11:52:14 PM +04 using RSA key ID 806741EF
+gpg: Good signature from "Alice (Alice) <alice@sangu.edu.ge>"
+
+
+The message was encrypted with Bob’s public key so only Bob (with his private key) can decrypt it.
+The message is signed with Alice’s private key; Bob uses Alice’s public key to verify the signature.
+Successful verification proves:
+	Authenticity: only Alice (who owns the private key) could have generated this signature.
+	Integrity: if the message had been modified, the signature check would fail.
